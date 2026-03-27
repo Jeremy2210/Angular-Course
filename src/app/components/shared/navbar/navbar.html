@@ -16,18 +16,16 @@
     color: red;
     text-decoration: underline;
   }
-
 </style>
 
 <nav>
-  <a
-    routerLink="/"
-    routerLinkActive="active"
-    [routerLinkActiveOptions]="{ exact: true }"
-  >Contador</a>
+  <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+    >Contador</a
+  >
 
-  <a [routerLink] = "['/hero']" [routerLinkActive]="'active'">Hero</a>
+  <a [routerLink]="['/hero']" [routerLinkActive]="'active'">Hero</a>
 
-  <a [routerLink] = "['/dragonball']" [routerLinkActive]="'active'">Dragonball</a>
+  <a [routerLink]="['/dragonball']" [routerLinkActive]="'active'">Dragonball</a>
 
+  <a routerLink="/dragonball-super" routerLinkActive="active">Dragonball Super</a>
 </nav>
