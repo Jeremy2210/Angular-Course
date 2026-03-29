@@ -7,4 +7,5 @@ import type { Character } from '../../interfaces/character.interfaces';
 })
 export class CharacterList {
   characters = input.required<Character[]>();
+  listName = input.required<string>();
 }
